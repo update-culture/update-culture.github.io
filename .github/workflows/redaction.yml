@@ -4,9 +4,11 @@
 # Lancement manuel possible : Actions › « Rédaction des fiches » › Run workflow.
 name: Rédaction des fiches
 
+# Désactivée pour l'instant (solution gratuite choisie : Claude rédige les fiches chaque semaine dans la conversation).
+# Pour la réactiver : ajouter le secret ANTHROPIC_API_KEY et remettre les deux lignes « schedule » ci-dessous.
 on:
-  schedule:
-    - cron: "17 0 * * *"   # vers 1 h 17 à Paris (heure d'hiver), 2 h 17 (heure d'été)
+  # schedule:
+  #   - cron: "17 0 * * *"   # vers 1 h 17 à Paris (heure d'hiver), 2 h 17 (heure d'été)
   workflow_dispatch:
     inputs:
       max_fiches:
