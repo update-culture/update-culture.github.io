@@ -34,7 +34,7 @@ await (async () => {
     if (Array.isArray(open) && open.some(i => (i.title || "").startsWith("Réserve de fiches basse"))) { console.log("Alerte « réserve basse » déjà ouverte."); return; }
     await gh("/issues", { method: "POST", body: JSON.stringify({
       title: `Réserve de fiches basse : dernière fiche le ${last}`,
-      body: `Il ne reste que ${Math.max(ahead, 0)} jour(s) de fiches d'avance (dernière fiche : ${last}).\n\nLa rédaction de nuit n'a sans doute pas publié ces derniers jours. Consultez le fichier \`etat-redaction.json\` du dépôt et le compte-rendu de la tâche « UpDate : nouvelle fiche du jour » dans Claude, ou demandez à Claude d'ajouter les fiches manquantes.\n\nCette alerte peut être fermée une fois le problème réglé.`
+      body: `Il ne reste que ${Math.max(ahead, 0)} jour(s) de fiches d'avance (dernière fiche : ${last}).\n\nLa rédaction automatique n'a sans doute pas publié ces derniers jours. Consultez le fichier \`etat-redaction.json\` du dépôt et l'onglet Actions › « Rédaction des fiches » (vérifiez notamment le secret ANTHROPIC_API_KEY et le crédit du compte API), ou demandez à Claude d'ajouter les fiches manquantes.\n\nCette alerte peut être fermée une fois le problème réglé.`
     }) });
     console.log(`Alerte ouverte : ${ahead} jour(s) d'avance seulement.`);
   } catch (e) { console.log("Veille de la réserve : " + e.message); }

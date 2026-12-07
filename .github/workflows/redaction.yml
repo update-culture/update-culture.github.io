@@ -1,0 +1,73 @@
+# UpDate — rédaction automatique des fiches, chaque nuit.
+# Garde 7 jours de fiches d'avance (3 nouvelles fiches au plus par nuit), puis lance l'audio.
+# Secret nécessaire : ANTHROPIC_API_KEY (Settings › Secrets and variables › Actions).
+# Lancement manuel possible : Actions › « Rédaction des fiches » › Run workflow.
+name: Rédaction des fiches
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # vers 1 h 17 à Paris (heure d'hiver), 2 h 17 (heure d'été)
+  workflow_dispatch:
+    inputs:
+      max_fiches:
+        description: "Nombre maximum de fiches à rédiger"
+        type: string
+        default: "3"
+
+permissions:
+  contents: write
+  pages: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: redaction
+  cancel-in-progress: false
+
+jobs:
+  redaction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: Rédiger les fiches manquantes
+        id: redac
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_FICHES: ${{ inputs.max_fiches || '3' }}
+          MODEL: ${{ vars.UPDATE_MODEL }}
+        run: python3 redaction.py
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "UpDate (rédaction)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fiches.json etat-redaction.json
+          git add -- *.jpg 2>/dev/null || true
+          git diff --cached --quiet && { echo "Rien de nouveau."; exit 0; }
+          titres=$(python3 -c "import json;e=json.load(open('etat-redaction.json'));print('\n'.join(f\"Ajouter la fiche du {f['date']} : {f['titre']}\" for f in e['fiches_ajoutees']))")
+          git commit -q -m "Rédaction automatique du $(TZ=Europe/Paris date +%Y-%m-%d)" -m "$titres"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 10; done
+          if [ "${{ steps.redac.outputs.ajoutees }}" != "0" ] && [ -n "${{ steps.redac.outputs.ajoutees }}" ]; then
+            gh workflow run audio.yml --ref main || echo "Audio non lancé."
+          fi
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || echo "Reconstruction du site non demandée (sans gravité)."
+      - name: Signaler un problème
+        if: steps.redac.outputs.probleme == 'oui' || steps.redac.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh issue list --state open --search "Rédaction automatique en échec in:title" --json number --jq 'length')
+          body=$(python3 -c "import json;e=json.load(open('etat-redaction.json'));print('Problèmes :\n- '+'\n- '.join(e['problemes'] or ['voir le journal de l\'exécution'])+f\"\n\nFiches d'avance : {e['fiches_davance']} (dernière fiche : {e['derniere_fiche']}).\n\nJournal : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\")" 2>/dev/null || echo "Voir le journal : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}")
+          if [ "$open" = "0" ]; then
+            gh issue create --title "Rédaction automatique en échec" --body "$body"
+          else
+            n=$(gh issue list --state open --search "Rédaction automatique en échec in:title" --json number --jq '.[0].number')
+            gh issue comment "$n" --body "$body"
+          fi
