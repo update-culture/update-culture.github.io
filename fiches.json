@@ -4261,7 +4261,41 @@
     "How fingerprints get their unique whorls (Phys.org)",
     "https://phys.org/news/2023-02-fingerprints-unique-whorls.amp"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     4.73,
+     17.08,
+     20.22,
+     38.0,
+     51.51,
+     54.42,
+     71.32,
+     90.53,
+     93.3,
+     115.83
+    ],
+    "dur": 130.5
+   },
+   "h": {
+    "starts": [
+     0.0,
+     4.4,
+     17.24,
+     20.31,
+     38.36,
+     52.78,
+     55.9,
+     74.64,
+     95.74,
+     98.59,
+     123.53
+    ],
+    "dur": 139.0
+   }
+  }
  },
  {
   "id": "lumieres",
@@ -4371,7 +4405,41 @@
     "8 décembre et Fête des Lumières : ce n'est pas la peste ! (Lyon Capitale)",
     "https://www.lyoncapitale.fr/Culture/8-decembre-et-Fete-des-Lumieres-ce-n-est-pas-la-peste"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     7.44,
+     17.96,
+     20.28,
+     36.25,
+     48.17,
+     51.24,
+     73.46,
+     89.05,
+     92.1,
+     117.41
+    ],
+    "dur": 136.0
+   },
+   "h": {
+    "starts": [
+     0.0,
+     7.78,
+     18.54,
+     21.14,
+     38.78,
+     50.98,
+     53.94,
+     78.21,
+     94.87,
+     98.37,
+     124.76
+    ],
+    "dur": 145.2
+   }
+  }
  },
  {
   "id": "dauphins",
@@ -4481,7 +4549,41 @@
     "Dolphins keep lifelong social memories (University of Chicago)",
     "https://news.uchicago.edu/story/dolphins-keep-lifelong-social-memories-longest-non-human-species"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     4.87,
+     14.97,
+     17.73,
+     34.25,
+     46.06,
+     48.24,
+     71.16,
+     73.27,
+     91.98,
+     111.99
+    ],
+    "dur": 125.5
+   },
+   "h": {
+    "starts": [
+     0.0,
+     5.43,
+     16.03,
+     18.96,
+     38.2,
+     50.75,
+     53.1,
+     77.63,
+     80.09,
+     99.99,
+     121.66
+    ],
+    "dur": 136.4
+   }
+  }
  },
  {
   "id": "lovelace",
@@ -4595,7 +4697,43 @@
     "Ada Lovelace (Encyclopædia Britannica)",
     "https://britannica.com/biography/Ada-Lovelace"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     7.65,
+     17.48,
+     19.93,
+     34.29,
+     52.4,
+     54.9,
+     72.13,
+     88.08,
+     89.8,
+     115.94,
+     125.65
+    ],
+    "dur": 142.9
+   },
+   "h": {
+    "starts": [
+     0.0,
+     7.42,
+     17.5,
+     20.3,
+     35.33,
+     55.16,
+     57.9,
+     76.21,
+     94.11,
+     96.09,
+     124.94,
+     135.65
+    ],
+    "dur": 154.9
+   }
+  }
  },
  {
   "id": "oignon",
@@ -4705,7 +4843,41 @@
     "An onion enzyme that makes the eyes water (Nature, 2002)",
     "https://www.nature.com/articles/419685a"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     5.95,
+     15.77,
+     18.27,
+     32.66,
+     48.33,
+     50.64,
+     69.08,
+     86.43,
+     88.67,
+     108.35
+    ],
+    "dur": 122.8
+   },
+   "h": {
+    "starts": [
+     0.0,
+     6.39,
+     17.89,
+     20.49,
+     35.83,
+     52.6,
+     55.07,
+     75.15,
+     94.08,
+     96.83,
+     118.95
+    ],
+    "dur": 134.4
+   }
+  }
  },
  {
   "id": "marconi",
@@ -4815,7 +4987,41 @@
     "Marconi (Heritage Newfoundland and Labrador)",
     "https://www.heritage.nf.ca/society/marconi.html"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     6.74,
+     18.37,
+     20.78,
+     39.91,
+     53.28,
+     57.52,
+     79.1,
+     102.24,
+     104.97,
+     125.07
+    ],
+    "dur": 139.1
+   },
+   "h": {
+    "starts": [
+     0.0,
+     6.81,
+     18.29,
+     21.24,
+     41.2,
+     55.89,
+     60.37,
+     84.01,
+     108.95,
+     112.25,
+     133.55
+    ],
+    "dur": 149.7
+   }
+  }
  },
  {
   "id": "australie",
@@ -4929,6 +5135,42 @@
     "En Australie, la tectonique des plaques affole les GPS (Futura)",
     "https://www.futura-sciences.com/planete/actualites/tectonique-plaques-australie-tectonique-plaques-affole-gps-63783/"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     7.47,
+     16.47,
+     19.05,
+     35.59,
+     45.98,
+     48.95,
+     71.72,
+     85.75,
+     88.07,
+     108.05,
+     120.48
+    ],
+    "dur": 136.8
+   },
+   "h": {
+    "starts": [
+     0.0,
+     7.9,
+     18.77,
+     21.48,
+     38.15,
+     49.92,
+     53.27,
+     79.56,
+     93.23,
+     95.56,
+     116.53,
+     130.19
+    ],
+    "dur": 147.9
+   }
+  }
  }
 ]
