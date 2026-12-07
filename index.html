@@ -360,7 +360,7 @@ button.wk{cursor:pointer}button.wk:hover{border-color:var(--accent)}
 
   <div class="fiche">
     <div class="main">
-      <figure><img id="fImg" alt=""><div class="ph" id="fPh" hidden><span class="ph-cat" id="phCat"></span><span class="ph-t" id="phT"></span><span class="label">Photo bientôt disponible</span></div><figcaption><span id="fCap"></span><span class="cr" id="fCr"></span></figcaption></figure>
+      <figure><img id="fImg" alt=""><div class="ph" id="fPh" hidden><span class="ph-cat" id="phCat"></span><span class="ph-t" id="phT"></span><span class="label">Sans photo</span></div><figcaption><span id="fCap"></span><span class="cr" id="fCr"></span></figcaption></figure>
       <div class="prose" id="fBody"></div>
       <div class="quiz" id="fQuiz"></div>
       <div class="src"><span class="label">Sources</span><ol id="fSrc"></ol></div>
@@ -455,7 +455,8 @@ function render(day){
   shownDate=day;const f=ficheOn(day);const d=parse(day===TODAY?TODAY:f.date);markRead(f.id); // en-tête : toujours la vraie date du jour
   $("hWd").textContent=JOURS[d.getDay()];$("hDn").textContent=d.getDate();$("hMo").textContent=MOIS[d.getMonth()]+" "+d.getFullYear();
   $("hCat").textContent=f.cat;$("hTitle").textContent=f.title;$("hLede").textContent=f.lede;
-  $("fImg").src=f.img;$("fImg").alt=f.cap;$("fCap").textContent=f.cap;$("fCr").textContent="Photo : "+f.cr;
+  if(f.img){$("fImg").hidden=false;$("fPh").hidden=true;$("fImg").src=f.img;$("fImg").alt=f.cap||"";$("fCap").textContent=f.cap||"";$("fCr").textContent=f.cr?"Photo : "+f.cr:"";}
+  else{$("fImg").hidden=true;$("fImg").removeAttribute("src");$("fPh").hidden=false;$("phCat").textContent="Fiche du jour";$("phT").textContent=f.cat;$("fCap").textContent="";$("fCr").textContent="";}
   $("fBody").innerHTML=f.body.map(b=>b[0]==="h"?`<h2>${esc(b[1])}</h2>`:b[0]==="p"?`<p>${b[1]}</p>`:testHTML()).join("");
   $("fFigs").innerHTML=f.figs.map(x=>`<li><span class="n">${esc(x[0])}</span><span class="t">${esc(x[1])}</span></li>`).join("");
   $("fKeep").innerHTML=f.keep.map(x=>`<li>${esc(x)}</li>`).join("");

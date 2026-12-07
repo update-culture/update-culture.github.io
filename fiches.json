@@ -4152,5 +4152,783 @@
     "dur": 142.9
    }
   }
+ },
+ {
+  "id": "empreintes",
+  "date": "2026-12-07",
+  "cat": "Corps humain",
+  "img": null,
+  "commons": null,
+  "cr": null,
+  "title": "Même les vrais jumeaux n'ont pas les mêmes empreintes digitales",
+  "lede": "Nos empreintes se dessinent avant la naissance, dans le ventre de notre mère. Les gènes donnent la forme générale, mais le hasard du développement rend chaque doigt unique, y compris chez des jumeaux identiques.",
+  "cap": null,
+  "body": [
+   [
+    "h",
+    "Un dessin tracé avant la naissance"
+   ],
+   [
+    "p",
+    "Les empreintes digitales sont formées par de fines crêtes de peau au bout des doigts. Elles apparaissent très tôt : les premières crêtes se forment vers la 13e semaine de grossesse, sur de petits renflements situés au bout des doigts du fœtus. Le dessin est définitivement fixé vers le 6e mois."
+   ],
+   [
+    "p",
+    "Ensuite, il ne change plus. Après une petite blessure ou une brûlure superficielle, la peau se reforme à l'identique, avec le même motif. C'est ce qui rend les empreintes si utiles pour identifier une personne."
+   ],
+   [
+    "h",
+    "Des vagues qui partent de trois points"
+   ],
+   [
+    "p",
+    "En 2023, une équipe internationale a expliqué comment ces motifs se forment, dans une étude publiée dans la revue Cell. Les crêtes naissent en trois endroits du bout du doigt, puis s'étendent comme des vagues. Là où ces vagues se rencontrent, elles dessinent des arcs, des boucles ou des tourbillons."
+   ],
+   [
+    "p",
+    "Le mécanisme suit ce qu'on appelle un « motif de Turing », du nom du mathématicien britannique Alan Turing. Dans les années 1950, il avait imaginé que des molécules qui favorisent la croissance et d'autres qui la freinent pouvaient, en s'opposant, créer des rayures ou des taches. C'est le même principe que pour les rayures du zèbre."
+   ],
+   [
+    "h",
+    "Pourquoi les jumeaux sont différents"
+   ],
+   [
+    "p",
+    "Les vrais jumeaux ont le même ADN, et leurs empreintes se ressemblent souvent par leur forme générale. Mais les détails diffèrent toujours : l'endroit où une crête se divise, s'arrête ou rejoint une autre. Ces détails dépendent de petites différences pendant la grossesse, comme la vitesse de croissance des doigts ou la position du fœtus. Chaque doigt d'une même personne a d'ailleurs son propre dessin."
+   ]
+  ],
+  "figs": [
+   [
+    "13e semaine",
+    "de grossesse : apparition des premières crêtes"
+   ],
+   [
+    "6e mois",
+    "le dessin est définitivement fixé"
+   ],
+   [
+    "3 points",
+    "de départ des vagues de crêtes"
+   ]
+  ],
+  "keep": [
+   "Les empreintes digitales se forment avant la naissance et ne changent plus ensuite.",
+   "Elles naissent de vagues de crêtes qui suivent un « motif de Turing ».",
+   "Même les vrais jumeaux ont des empreintes différentes dans le détail."
+  ],
+  "quiz": [
+   {
+    "q": "Quand les premières crêtes des empreintes apparaissent-elles ?",
+    "o": [
+     "Vers la 13e semaine de grossesse",
+     "À la naissance",
+     "Vers l'âge de 2 ans"
+    ],
+    "a": 0,
+    "e": "Elles se forment vers la 13e semaine et le dessin est fixé vers le 6e mois de grossesse."
+   },
+   {
+    "q": "Les vrais jumeaux ont-ils les mêmes empreintes ?",
+    "o": [
+     "Oui, exactement les mêmes",
+     "Non, les détails diffèrent toujours",
+     "Seulement sur les pouces"
+    ],
+    "a": 1,
+    "e": "Ils ont le même ADN, mais les petites différences de développement modifient les détails."
+   },
+   {
+    "q": "Quel mathématicien avait imaginé le mécanisme qui forme ces motifs ?",
+    "o": [
+     "Isaac Newton",
+     "Alan Turing",
+     "Blaise Pascal"
+    ],
+    "a": 1,
+    "e": "Alan Turing avait proposé dans les années 1950 un mécanisme expliquant rayures et taches dans la nature."
+   }
+  ],
+  "src": [
+   [
+    "Empreinte digitale : qu'est-ce que c'est ? (Futura)",
+    "https://www.futura-sciences.com/sante/definitions/medecine-empreinte-digitale-3302/"
+   ],
+   [
+    "How fingerprints form was a mystery — until now (Science News)",
+    "https://sciencenews.org/article/fingerprints-form-mystery"
+   ],
+   [
+    "How fingerprints get their unique whorls (Phys.org)",
+    "https://phys.org/news/2023-02-fingerprints-unique-whorls.amp"
+   ]
+  ]
+ },
+ {
+  "id": "lumieres",
+  "date": "2026-12-08",
+  "cat": "Histoire",
+  "img": "lumieres.jpg",
+  "commons": "File:Lyon fete des Lumieres 2013.jpg",
+  "cr": "Myrabella, CC BY-SA (Wikimedia Commons)",
+  "title": "La Fête des Lumières de Lyon est née d'une inauguration gâchée par la pluie, le 8 décembre 1852",
+  "lede": "Chaque 8 décembre, les Lyonnais posent des bougies à leurs fenêtres. Cette tradition est née presque par hasard, un soir où la fête officielle avait été ruinée par le mauvais temps.",
+  "cap": "Lyon pendant la Fête des Lumières 2013, vue depuis la colline de Fourvière.",
+  "body": [
+   [
+    "h",
+    "Une statue pour Fourvière"
+   ],
+   [
+    "p",
+    "Au milieu du XIXe siècle, Lyon fait installer une grande statue dorée de la Vierge Marie au sommet du clocher de la chapelle de Fourvière, sur la colline qui domine la ville. Son inauguration est prévue le 8 septembre 1852, jour d'une fête consacrée à Marie."
+   ],
+   [
+    "p",
+    "Mais au dernier moment, une crue de la Saône inonde l'atelier du fondeur et empêche de terminer la statue à temps. La cérémonie est repoussée à la fête mariale suivante : le 8 décembre."
+   ],
+   [
+    "h",
+    "Le soir où tout a basculé"
+   ],
+   [
+    "p",
+    "Le 8 décembre 1852, il pleut à verse. Les feux d'artifice et les illuminations prévus sont annulés. Mais le soir, le ciel s'éclaircit. Les Lyonnais, qui attendaient la fête, allument alors spontanément des lumignons, de petites bougies placées dans des verres, au bord de leurs fenêtres. Ils sortent dans les rues pour admirer la ville éclairée et chanter."
+   ],
+   [
+    "p",
+    "Une légende plus ancienne est souvent racontée : les dirigeants de la ville auraient fait un vœu à la Vierge en 1643 pour échapper à la peste. Ce vœu a bien existé, mais selon les historiens, ce n'est pas lui qui est à l'origine des illuminations du 8 décembre."
+   ],
+   [
+    "h",
+    "D'une tradition à un grand festival"
+   ],
+   [
+    "p",
+    "Depuis 1852, la tradition des lumignons s'est maintenue presque chaque année. À partir de 1989, la mairie ajoute des mises en lumière de monuments. Depuis 1999, la fête dure quatre jours, avec des œuvres lumineuses projetées sur les façades de la ville. Elle attire aujourd'hui plusieurs millions de visiteurs, mais le geste le plus simple reste le même : une bougie posée à la fenêtre."
+   ]
+  ],
+  "figs": [
+   [
+    "8 déc. 1852",
+    "inauguration de la statue et premiers lumignons"
+   ],
+   [
+    "1999",
+    "la fête passe à quatre jours"
+   ],
+   [
+    "des millions",
+    "de visiteurs chaque année"
+   ]
+  ],
+  "keep": [
+   "La Fête des Lumières commémore l'inauguration de la statue de la Vierge à Fourvière, le 8 décembre 1852.",
+   "La pluie ayant gâché la fête officielle, les Lyonnais ont allumé spontanément des lumignons.",
+   "Le vœu contre la peste de 1643 n'est pas à l'origine de ces illuminations."
+  ],
+  "quiz": [
+   {
+    "q": "Pourquoi l'inauguration de la statue a-t-elle été repoussée au 8 décembre ?",
+    "o": [
+     "À cause d'une crue de la Saône",
+     "À cause d'une guerre",
+     "Parce que la statue avait été volée"
+    ],
+    "a": 0,
+    "e": "La crue a touché l'atelier du fondeur et retardé la statue, prévue pour le 8 septembre."
+   },
+   {
+    "q": "Qu'ont fait les Lyonnais le soir du 8 décembre 1852 ?",
+    "o": [
+     "Ils ont tiré des feux d'artifice",
+     "Ils ont allumé des lumignons à leurs fenêtres",
+     "Ils sont restés chez eux à cause de la pluie"
+    ],
+    "a": 1,
+    "e": "Le ciel s'est éclairci le soir et les habitants ont spontanément illuminé leurs fenêtres."
+   },
+   {
+    "q": "Depuis quand la fête dure-t-elle quatre jours ?",
+    "o": [
+     "1852",
+     "1999",
+     "2020"
+    ],
+    "a": 1,
+    "e": "La Fête des Lumières sous sa forme actuelle, sur quatre jours, existe depuis 1999."
+   }
+  ],
+  "src": [
+   [
+    "Le 8 décembre, illuminez la ville avec vos lumignons (Ville de Lyon)",
+    "https://www.lyon.fr/node/914334"
+   ],
+   [
+    "Les origines de la Fête des Lumières (Visiter Lyon)",
+    "https://www.visiterlyon.com/sortir/les-grands-evenements/fete-des-lumieres/les-origines-de-la-fete-des-lumieres"
+   ],
+   [
+    "8 décembre et Fête des Lumières : ce n'est pas la peste ! (Lyon Capitale)",
+    "https://www.lyoncapitale.fr/Culture/8-decembre-et-Fete-des-Lumieres-ce-n-est-pas-la-peste"
+   ]
+  ]
+ },
+ {
+  "id": "dauphins",
+  "date": "2026-12-09",
+  "cat": "Animaux",
+  "img": "dauphins.jpg",
+  "commons": "File:Tursiops truncatus 01.jpg",
+  "cr": "NASA, domaine public",
+  "title": "Les dauphins ont chacun un « nom » et s'en souviennent pendant plus de 20 ans",
+  "lede": "Chaque grand dauphin invente son propre sifflement, qui lui sert de prénom. Ses compagnons l'apprennent, l'imitent pour l'appeler… et le reconnaissent encore deux décennies plus tard.",
+  "cap": "Un grand dauphin surfe dans le sillage d'un bateau de recherche, en Floride, près du Centre spatial Kennedy.",
+  "body": [
+   [
+    "h",
+    "Un sifflement qui sert de prénom"
+   ],
+   [
+    "p",
+    "Chez les grands dauphins, chaque individu possède un sifflement qui n'appartient qu'à lui. Les scientifiques l'appellent le « sifflement signature ». Ce n'est pas un son avec lequel le dauphin naît : il le met au point lui-même pendant ses premiers mois, avant son premier anniversaire, en s'inspirant des sons qu'il entend autour de lui."
+   ],
+   [
+    "p",
+    "Ce sifflement reste ensuite très stable, souvent pendant des dizaines d'années. Un dauphin l'utilise pour annoncer sa présence, par exemple quand il est loin de son groupe ou qu'il ne voit pas les autres."
+   ],
+   [
+    "h",
+    "S'appeler par son nom"
+   ],
+   [
+    "p",
+    "En 2013, deux chercheurs de l'université de St Andrews, en Écosse, Stephanie King et Vincent Janik, ont montré que les dauphins utilisent ces sifflements comme nous utilisons les prénoms. Non seulement ils lancent leur propre sifflement pour se présenter, mais ils imitent aussi celui d'un autre dauphin pour l'interpeller. Et quand un dauphin entend une copie de son propre sifflement, il répond souvent."
+   ],
+   [
+    "h",
+    "Une mémoire record"
+   ],
+   [
+    "p",
+    "La même année, le biologiste Jason Bruck, de l'université de Chicago, a testé la mémoire de 53 grands dauphins vivant dans six parcs différents. Ces parcs s'échangent des animaux et savent précisément qui a vécu avec qui. Il leur a fait écouter, par un haut-parleur sous l'eau, les sifflements d'anciens compagnons de bassin."
+   ],
+   [
+    "p",
+    "Les dauphins réagissaient bien plus aux sifflements d'animaux connus qu'à ceux d'inconnus. Ils s'approchaient du haut-parleur et sifflaient parfois en retour. Une femelle, Bailey, a reconnu le sifflement d'Allie, avec qui elle avait vécu plus de 20 ans auparavant. C'était alors la plus longue mémoire sociale jamais mesurée chez un animal autre que l'humain."
+   ]
+  ],
+  "figs": [
+   [
+    "< 1 an",
+    "l'âge auquel le dauphin crée son sifflement"
+   ],
+   [
+    "53",
+    "dauphins testés dans l'étude de 2013"
+   ],
+   [
+    "> 20 ans",
+    "de mémoire d'un ancien compagnon"
+   ]
+  ],
+  "keep": [
+   "Chaque grand dauphin crée son propre sifflement, qui fonctionne comme un prénom.",
+   "Les dauphins imitent le sifflement d'un autre pour l'appeler.",
+   "Ils reconnaissent le sifflement d'anciens compagnons après plus de 20 ans."
+  ],
+  "quiz": [
+   {
+    "q": "À quoi sert le « sifflement signature » d'un dauphin ?",
+    "o": [
+     "À chasser les poissons",
+     "À l'identifier, comme un prénom",
+     "À annoncer une tempête"
+    ],
+    "a": 1,
+    "e": "Chaque dauphin a son sifflement unique, que les autres apprennent et utilisent pour l'appeler."
+   },
+   {
+    "q": "Comment un dauphin en appelle-t-il un autre ?",
+    "o": [
+     "En imitant le sifflement de l'autre",
+     "En tapant l'eau avec sa queue",
+     "En changeant de couleur"
+    ],
+    "a": 0,
+    "e": "Stephanie King et Vincent Janik ont montré que les dauphins copient le sifflement d'un congénère pour l'interpeller."
+   },
+   {
+    "q": "Combien de temps un dauphin peut-il se souvenir du sifflement d'un ancien compagnon ?",
+    "o": [
+     "Quelques jours",
+     "Environ un an",
+     "Plus de 20 ans"
+    ],
+    "a": 2,
+    "e": "L'étude de Jason Bruck, en 2013, a mesuré une mémoire d'au moins 20 ans."
+   }
+  ],
+  "src": [
+   [
+    "Comment les dauphins parviennent-ils à s'appeler par des « noms » uniques ? (Futura)",
+    "https://www.futura-sciences.com/planete/questions-reponses/animaux-dauphins-parviennent-ils-appeler-noms-uniques-sein-leur-groupe-25104/"
+   ],
+   [
+    "Dolphins remember each other for decades (Nature)",
+    "https://www.nature.com/articles/nature.2013.13519"
+   ],
+   [
+    "Dolphins keep lifelong social memories (University of Chicago)",
+    "https://news.uchicago.edu/story/dolphins-keep-lifelong-social-memories-longest-non-human-species"
+   ]
+  ]
+ },
+ {
+  "id": "lovelace",
+  "date": "2026-12-10",
+  "cat": "Portrait",
+  "img": "lovelace.jpg",
+  "commons": "File:Ada Lovelace portrait.jpg",
+  "cr": "Alfred Edward Chalon (attribué), vers 1840, Science Museum Group, domaine public",
+  "title": "Ada Lovelace, née le 10 décembre 1815, a écrit l'un des tout premiers programmes informatiques",
+  "lede": "Fille d'un poète célèbre, elle a imaginé, un siècle avant les premiers ordinateurs, ce que pourrait faire une machine à calculer… bien au-delà des calculs.",
+  "cap": "Portrait d'Ada Lovelace à l'aquarelle, vers 1840, attribué à Alfred Edward Chalon.",
+  "body": [
+   [
+    "h",
+    "La fille de Lord Byron"
+   ],
+   [
+    "p",
+    "Augusta Ada Byron naît le 10 décembre 1815 à Londres. Son père est le poète Lord Byron, l'un des écrivains les plus célèbres de son époque. Mais ses parents se séparent alors qu'elle n'a que deux mois, et elle ne connaîtra jamais son père."
+   ],
+   [
+    "p",
+    "Sa mère, Annabella, passionnée de mathématiques, veut l'éloigner de la poésie de Byron. Elle lui fait donner des cours de sciences et de mathématiques, ce qui est rare pour une jeune fille à l'époque. En 1835, Ada épouse William King, qui devient comte de Lovelace : elle prend alors le nom d'Ada Lovelace."
+   ],
+   [
+    "h",
+    "La rencontre avec Babbage"
+   ],
+   [
+    "p",
+    "En 1833, à 17 ans, Ada rencontre le mathématicien Charles Babbage. Il conçoit des machines à calculer mécaniques, et surtout un projet très ambitieux : la « machine analytique ». Elle ne sera jamais construite, mais ses plans annoncent les ordinateurs modernes."
+   ],
+   [
+    "p",
+    "En 1842, un ingénieur italien, Luigi Menabrea, publie en français un article sur cette machine. Ada le traduit en anglais et y ajoute des notes, nommées de A à G, plus longues que l'article lui-même. Le tout paraît en 1843."
+   ],
+   [
+    "h",
+    "La note G"
+   ],
+   [
+    "p",
+    "Dans la note G, Ada décrit étape par étape comment la machine pourrait calculer une suite de nombres compliquée, les nombres de Bernoulli. Ce texte est souvent considéré comme le premier programme informatique publié. Les historiens débattent encore de la part exacte de Babbage, qui avait lui-même écrit de petits programmes. Mais Ada est allée plus loin : elle a compris qu'une telle machine pourrait manipuler autre chose que des nombres, par exemple des notes de musique."
+   ],
+   [
+    "p",
+    "Ada Lovelace meurt en 1852, à 36 ans. En 1979, un langage informatique est baptisé « Ada » en son honneur."
+   ]
+  ],
+  "figs": [
+   [
+    "1815",
+    "naissance à Londres"
+   ],
+   [
+    "1843",
+    "publication de ses notes, dont la note G"
+   ],
+   [
+    "36 ans",
+    "son âge à sa mort, en 1852"
+   ]
+  ],
+  "keep": [
+   "Ada Lovelace, fille de Lord Byron, est née le 10 décembre 1815.",
+   "Sa note G, publiée en 1843, est souvent considérée comme le premier programme informatique.",
+   "Elle avait compris qu'une machine pourrait traiter autre chose que des nombres."
+  ],
+  "quiz": [
+   {
+    "q": "Qui était le père d'Ada Lovelace ?",
+    "o": [
+     "Le poète Lord Byron",
+     "Le mathématicien Charles Babbage",
+     "Le roi d'Angleterre"
+    ],
+    "a": 0,
+    "e": "Elle était la fille de Lord Byron, qu'elle n'a jamais connu."
+   },
+   {
+    "q": "Sur quelle machine Ada Lovelace a-t-elle travaillé ?",
+    "o": [
+     "La machine à vapeur de Watt",
+     "La machine analytique de Charles Babbage",
+     "Le télégraphe de Morse"
+    ],
+    "a": 1,
+    "e": "La machine analytique, jamais construite, préfigurait l'ordinateur."
+   },
+   {
+    "q": "Que calculait le programme décrit dans la note G ?",
+    "o": [
+     "Les nombres de Bernoulli",
+     "La distance de la Lune",
+     "Le calendrier des marées"
+    ],
+    "a": 0,
+    "e": "Ada y explique étape par étape comment la machine calculerait ces nombres."
+   }
+  ],
+  "src": [
+   [
+    "This 'Countess of Computing' wrote the first computer program (National Geographic)",
+    "https://www.nationalgeographic.com/history/history-magazine/article/this-countess-of-computing-wrote-the-first-computer-program"
+   ],
+   [
+    "Ada Lovelace : la princesse des algorithmes (Cnam)",
+    "https://www.cnam.fr/actualites/recherche-innovation/au-coeur-des-labos/ada-lovelace-la-princesse-des-algorithmes"
+   ],
+   [
+    "Ada Lovelace (Encyclopædia Britannica)",
+    "https://britannica.com/biography/Ada-Lovelace"
+   ]
+  ]
+ },
+ {
+  "id": "oignon",
+  "date": "2026-12-11",
+  "cat": "Sciences du quotidien",
+  "img": "oignon.jpg",
+  "commons": "File:Onion on White.JPG",
+  "cr": "Colin, CC BY-SA (Wikimedia Commons)",
+  "title": "L'oignon nous fait pleurer pour se défendre, grâce à une enzyme découverte en 2002",
+  "lede": "Un oignon entier ne contient aucune substance qui fait pleurer. Elle n'apparaît qu'au moment où on le coupe, par une réaction chimique en chaîne qui sert à repousser les animaux.",
+  "cap": "Un oignon jaune. Tant qu'il n'est pas coupé, il ne fait pas pleurer.",
+  "body": [
+   [
+    "h",
+    "Une arme chimique cachée"
+   ],
+   [
+    "p",
+    "L'oignon est une plante qui se défend. Ses cellules contiennent des molécules soufrées et, séparées d'elles, des enzymes, ces protéines qui accélèrent les réactions chimiques. Tant que l'oignon est intact, ces ingrédients ne se rencontrent pas."
+   ],
+   [
+    "p",
+    "Quand on le coupe, ou quand un animal le croque, les cellules se brisent. Une première enzyme, l'alliinase, transforme les molécules soufrées en un composé instable. C'est aussi cette réaction qui donne à l'oignon une grande partie de son goût et de son odeur."
+   ],
+   [
+    "h",
+    "L'enzyme qui fait pleurer"
+   ],
+   [
+    "p",
+    "Pendant longtemps, on a cru que cette seule réaction suffisait à produire le gaz qui pique les yeux. En 2002, des chercheurs japonais ont montré dans la revue Nature qu'il fallait une seconde enzyme, jusque-là inconnue. Ils l'ont appelée « facteur lacrymal synthase », c'est-à-dire l'enzyme qui fabrique la substance qui fait pleurer."
+   ],
+   [
+    "p",
+    "Cette enzyme produit un gaz au nom compliqué : l'oxyde de propanethial. Il s'échappe dans l'air et atteint nos yeux. Au contact de l'eau qui les recouvre, il forme un acide irritant. Les nerfs de l'œil donnent l'alerte, et les glandes lacrymales produisent des larmes pour rincer l'irritant."
+   ],
+   [
+    "h",
+    "Vers un oignon sans larmes ?"
+   ],
+   [
+    "p",
+    "Cette découverte a ouvert une piste : si l'on réduit l'activité de la seconde enzyme, on peut imaginer un oignon qui ne fait plus pleurer tout en gardant son goût, puisque celui-ci dépend surtout de la première. Des chercheurs ont déjà travaillé sur de tels oignons. En attendant, des lunettes bien ajustées restent une solution simple pour protéger ses yeux."
+   ]
+  ],
+  "figs": [
+   [
+    "2",
+    "enzymes nécessaires pour produire le gaz"
+   ],
+   [
+    "2002",
+    "découverte de l'enzyme qui fait pleurer"
+   ],
+   [
+    "0",
+    "substance lacrymogène dans un oignon intact"
+   ]
+  ],
+  "keep": [
+   "Un oignon intact ne contient pas la substance qui fait pleurer.",
+   "En le coupant, deux enzymes produisent un gaz irritant, l'oxyde de propanethial.",
+   "C'est un moyen de défense de la plante contre les animaux."
+  ],
+  "quiz": [
+   {
+    "q": "Pourquoi l'oignon produit-il ce gaz irritant ?",
+    "o": [
+     "Pour attirer les abeilles",
+     "Pour se défendre contre ceux qui l'attaquent",
+     "Pour mûrir plus vite"
+    ],
+    "a": 1,
+    "e": "La réaction se déclenche quand ses cellules sont abîmées, par exemple par un animal."
+   },
+   {
+    "q": "Qu'a-t-on découvert en 2002 ?",
+    "o": [
+     "Qu'il faut une seconde enzyme pour produire le gaz",
+     "Que l'oignon est un fruit",
+     "Que l'oignon contient du sucre"
+    ],
+    "a": 0,
+    "e": "Des chercheurs japonais ont découvert l'enzyme « facteur lacrymal synthase »."
+   },
+   {
+    "q": "Que se passe-t-il quand le gaz atteint l'œil ?",
+    "o": [
+     "Il colore l'œil en rouge",
+     "Il forme un acide irritant au contact de l'eau de l'œil",
+     "Il endort les nerfs"
+    ],
+    "a": 1,
+    "e": "L'acide irrite les nerfs, et les larmes viennent le rincer."
+   }
+  ],
+  "src": [
+   [
+    "Why does chopping an onion make you cry? (Bibliothèque du Congrès)",
+    "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+   ],
+   [
+    "Why chopping onions can turn on the waterworks (Royal Society of Chemistry)",
+    "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article"
+   ],
+   [
+    "An onion enzyme that makes the eyes water (Nature, 2002)",
+    "https://www.nature.com/articles/419685a"
+   ]
+  ]
+ },
+ {
+  "id": "marconi",
+  "date": "2026-12-12",
+  "cat": "Inventions",
+  "img": "marconi.jpg",
+  "commons": "File:Guglielmo Marconi.jpg",
+  "cr": "Pach Brothers, 1908, Bibliothèque du Congrès, domaine public",
+  "title": "Le 12 décembre 1901, Marconi capte le premier signal radio à traverser l'Atlantique",
+  "lede": "Trois petits « bips » en morse, envoyés d'Angleterre et reçus au Canada grâce à une antenne suspendue à un cerf-volant. Beaucoup de scientifiques pensaient pourtant que c'était impossible.",
+  "cap": "Guglielmo Marconi photographié en 1908.",
+  "body": [
+   [
+    "h",
+    "Un pari contre les sceptiques"
+   ],
+   [
+    "p",
+    "Guglielmo Marconi est un inventeur italien né en 1874. Depuis le milieu des années 1890, il fait des expériences de « télégraphie sans fil » : envoyer des messages en morse grâce aux ondes radio, sans câble. Il réussit à franchir des distances de plus en plus grandes."
+   ],
+   [
+    "p",
+    "Mais traverser l'océan Atlantique semble hors de portée. Beaucoup de scientifiques pensent que les ondes radio vont tout droit et se perdront dans l'espace, au lieu de suivre la courbure de la Terre. Marconi est persuadé du contraire."
+   ],
+   [
+    "h",
+    "Un émetteur en Angleterre, un cerf-volant au Canada"
+   ],
+   [
+    "p",
+    "En 1901, il fait construire un émetteur très puissant à Poldhu, en Cornouailles, au sud-ouest de l'Angleterre. Puis il s'installe à Signal Hill, une colline de St. John's, à Terre-Neuve, presque le point d'Amérique du Nord le plus proche de l'Europe. Le vent est si fort que les ballons et les cerfs-volants censés porter l'antenne sont d'abord emportés."
+   ],
+   [
+    "p",
+    "Chaque jour, à heure fixe, l'équipe de Poldhu envoie la lettre « S » en morse : trois points brefs, un signal facile à reconnaître. Le 12 décembre 1901, avec une antenne d'environ 150 mètres accrochée à un cerf-volant, Marconi et son assistant George Kemp entendent dans leur écouteur trois faibles clics. Le signal a parcouru environ 3 500 kilomètres."
+   ],
+   [
+    "h",
+    "Le début de la radio mondiale"
+   ],
+   [
+    "p",
+    "Marconi n'a que 27 ans. Son exploit montre que la radio peut relier les continents. En 1909, il reçoit le prix Nobel de physique, qu'il partage avec l'Allemand Ferdinand Braun. Quelques années plus tard, en 1912, c'est une station radio de Terre-Neuve, au cap Race, qui capte les appels de détresse du Titanic."
+   ]
+  ],
+  "figs": [
+   [
+    "12 déc. 1901",
+    "le premier signal transatlantique"
+   ],
+   [
+    "≈ 3 500 km",
+    "entre Poldhu et Signal Hill"
+   ],
+   [
+    "3 points",
+    "la lettre S en morse"
+   ]
+  ],
+  "keep": [
+   "Le 12 décembre 1901, Marconi reçoit à Terre-Neuve un signal radio envoyé d'Angleterre.",
+   "Le message était la lettre S en morse : trois points.",
+   "Il prouvait que les ondes radio pouvaient franchir un océan."
+  ],
+  "quiz": [
+   {
+    "q": "Quel message Marconi a-t-il reçu ?",
+    "o": [
+     "Le mot « Bonjour »",
+     "La lettre S en morse",
+     "Un air de musique"
+    ],
+    "a": 1,
+    "e": "Trois points brefs, choisis parce qu'ils étaient faciles à reconnaître."
+   },
+   {
+    "q": "Comment l'antenne de réception était-elle maintenue en l'air ?",
+    "o": [
+     "Par un cerf-volant",
+     "Par un clocher",
+     "Par un mât de navire"
+    ],
+    "a": 0,
+    "e": "Le vent ayant emporté les premiers essais, une antenne d'environ 150 m a été suspendue à un cerf-volant."
+   },
+   {
+    "q": "Que pensaient de nombreux scientifiques avant l'expérience ?",
+    "o": [
+     "Que les ondes radio ne pourraient pas suivre la courbure de la Terre",
+     "Que la radio était dangereuse pour la santé",
+     "Que le morse était dépassé"
+    ],
+    "a": 0,
+    "e": "Marconi a prouvé le contraire en franchissant l'Atlantique."
+   }
+  ],
+  "src": [
+   [
+    "12 décembre 1901 : Marconi réalise la première transmission radio (Hérodote)",
+    "https://www.herodote.net/12_decembre_1901-evenement-19011212.php"
+   ],
+   [
+    "Guglielmo Marconi (L'Encyclopédie canadienne)",
+    "https://www.thecanadianencyclopedia.ca/fr/article/guglielmo-marconi"
+   ],
+   [
+    "Marconi (Heritage Newfoundland and Labrador)",
+    "https://www.heritage.nf.ca/society/marconi.html"
+   ]
+  ]
+ },
+ {
+  "id": "australie",
+  "date": "2026-12-13",
+  "cat": "Géographie",
+  "img": "australie.jpg",
+  "commons": "File:Australia satellite plane.jpg",
+  "cr": "Reto Stöckl, NASA Goddard Space Flight Center, domaine public",
+  "title": "L'Australie se déplace de 7 cm par an, et ses cartes ont dû être décalées de 1,8 mètre",
+  "lede": "C'est le continent qui bouge le plus vite sur Terre. Au point que les coordonnées GPS et les cartes du pays ne coïncidaient plus, et qu'il a fallu tout recaler.",
+  "cap": "L'Australie vue par satellite (image composée de la NASA).",
+  "body": [
+   [
+    "h",
+    "Le continent le plus rapide"
+   ],
+   [
+    "p",
+    "La surface de la Terre est découpée en grandes plaques qui se déplacent lentement : c'est la tectonique des plaques. L'Australie se trouve sur la plaque australienne, la plaque continentale la plus rapide de la planète. Elle avance d'environ 7 centimètres par an vers le nord-est."
+   ],
+   [
+    "p",
+    "C'est imperceptible au quotidien. Mais en une trentaine d'années, cela représente plus de deux mètres. Et avec les techniques modernes de positionnement, ces mètres comptent."
+   ],
+   [
+    "h",
+    "Des cartes en retard sur le GPS"
+   ],
+   [
+    "p",
+    "Pour tracer ses cartes, l'Australie utilisait un système de coordonnées appelé GDA94, calé sur la position du continent en 1994. Mais le GPS, lui, repose sur un repère mondial qui ne suit pas le continent. Année après année, l'écart a grandi : environ 1,5 mètre au milieu des années 2010, et environ 1,8 mètre attendu en 2020."
+   ],
+   [
+    "p",
+    "Quand le GPS d'un téléphone n'était précis qu'à 5 ou 10 mètres près, ce décalage passait inaperçu. Mais les tracteurs autonomes, les voitures sans conducteur ou les relevés de terrain ont besoin d'une précision de quelques centimètres."
+   ],
+   [
+    "h",
+    "Recaler tout un pays"
+   ],
+   [
+    "p",
+    "L'Australie a donc adopté un nouveau système, le GDA2020. Il décale officiellement les coordonnées du pays d'environ 1,8 mètre vers le nord-est, pour les remettre en accord avec le GPS. Le gouvernement a aussi investi 225 millions de dollars australiens pour offrir à tous une position précise à 10 centimètres ou mieux."
+   ],
+   [
+    "p",
+    "Ce mouvement ne s'arrêtera pas. Il crée des tensions dans la roche qui contribuent aux tremblements de terre du pays. Et dans des centaines de millions d'années, la plaque australienne pourrait finir par entrer en collision avec l'Asie."
+   ]
+  ],
+  "figs": [
+   [
+    "≈ 7 cm/an",
+    "la vitesse de l'Australie vers le nord-est"
+   ],
+   [
+    "1,8 m",
+    "le décalage officiel des coordonnées"
+   ],
+   [
+    "10 cm",
+    "la précision visée pour le positionnement"
+   ]
+  ],
+  "keep": [
+   "L'Australie se déplace d'environ 7 cm par an : c'est la plaque continentale la plus rapide.",
+   "Ses coordonnées officielles et le GPS s'étaient écartés d'environ 1,8 mètre.",
+   "Le système GDA2020 a recalé les cartes du pays."
+  ],
+  "quiz": [
+   {
+    "q": "De combien l'Australie se déplace-t-elle chaque année ?",
+    "o": [
+     "Environ 7 mm",
+     "Environ 7 cm",
+     "Environ 7 m"
+    ],
+    "a": 1,
+    "e": "La plaque australienne avance d'environ 7 centimètres par an vers le nord-est."
+   },
+   {
+    "q": "Pourquoi a-t-il fallu modifier les coordonnées du pays ?",
+    "o": [
+     "Parce que le continent avait bougé par rapport au repère du GPS",
+     "Parce que l'Australie avait changé de nom",
+     "Parce que les satellites étaient tombés en panne"
+    ],
+    "a": 0,
+    "e": "L'écart entre les cartes et le GPS atteignait environ 1,8 mètre."
+   },
+   {
+    "q": "Vers quelle direction l'Australie se déplace-t-elle ?",
+    "o": [
+     "Vers le sud-ouest",
+     "Vers le nord-est",
+     "Elle ne bouge pas"
+    ],
+    "a": 1,
+    "e": "Elle se dirige vers le nord-est, en direction de l'Asie."
+   }
+  ],
+  "src": [
+   [
+    "Geocentric Datum of Australia 2020 (Geoscience Australia)",
+    "https://www.ga.gov.au/scientific-topics/positioning-navigation/geodesy/datums-projections/gda2020"
+   ],
+   [
+    "GDA2020 (Intergovernmental Committee on Surveying and Mapping)",
+    "https://icsm.gov.au/gda2020"
+   ],
+   [
+    "En Australie, la tectonique des plaques affole les GPS (Futura)",
+    "https://www.futura-sciences.com/planete/actualites/tectonique-plaques-australie-tectonique-plaques-affole-gps-63783/"
+   ]
+  ]
  }
 ]
