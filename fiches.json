@@ -5281,7 +5281,41 @@
     "The race to the South Pole: Scott and Amundsen (Royal Museums Greenwich)",
     "https://www.rmg.co.uk/stories/topics/race-south-pole-scott-amundsen"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     6.92,
+     18.58,
+     21.13,
+     44.3,
+     63.21,
+     65.6,
+     83.72,
+     100.91,
+     103.16,
+     128.99
+    ],
+    "dur": 143.4
+   },
+   "h": {
+    "starts": [
+     0.0,
+     7.51,
+     19.38,
+     22.29,
+     48.08,
+     67.28,
+     70.39,
+     90.81,
+     109.51,
+     112.01,
+     139.05
+    ],
+    "dur": 155.0
+   }
+  }
  },
  {
   "id": "ciel-bleu",
@@ -5391,7 +5425,41 @@
     "Bleu, blanc, rouge : pourquoi le ciel change-t-il de couleur ? (Futura)",
     "https://www.futura-sciences.com/planete/actualites/climatologie-bleu-blanc-rouge-ciel-change-t-il-couleur-23569/"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     4.84,
+     15.61,
+     18.61,
+     33.48,
+     49.29,
+     52.27,
+     72.02,
+     85.93,
+     88.84,
+     111.06
+    ],
+    "dur": 129.0
+   },
+   "h": {
+    "starts": [
+     0.0,
+     5.44,
+     16.76,
+     20.19,
+     35.44,
+     52.82,
+     56.37,
+     79.72,
+     94.87,
+     98.83,
+     122.94
+    ],
+    "dur": 142.0
+   }
+  }
  },
  {
   "id": "manchot",
@@ -5501,7 +5569,41 @@
     "Le manchot empereur est égoïste… ce qui réchauffe la communauté (Futura)",
     "https://www.futura-sciences.com/planete/actualites/zoologie-manchot-empereur-egoiste-ce-rechauffe-communaute-42782/"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     6.48,
+     16.98,
+     19.37,
+     41.26,
+     43.38,
+     58.24,
+     77.41,
+     79.9,
+     98.03,
+     108.0
+    ],
+    "dur": 122.0
+   },
+   "h": {
+    "starts": [
+     0.0,
+     7.16,
+     18.9,
+     21.27,
+     42.73,
+     45.33,
+     61.99,
+     83.03,
+     85.67,
+     104.54,
+     115.03
+    ],
+    "dur": 130.7
+   }
+  }
  },
  {
   "id": "wright",
@@ -5611,7 +5713,41 @@
     "Vols historiques des frères Wright (Encyclopædia Universalis)",
     "https://www.universalis.fr/encyclopedie/vols-historiques-des-freres-wright/"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     6.22,
+     18.3,
+     20.82,
+     38.97,
+     63.01,
+     65.3,
+     85.48,
+     106.05,
+     108.32,
+     130.28
+    ],
+    "dur": 145.3
+   },
+   "h": {
+    "starts": [
+     0.0,
+     6.77,
+     19.19,
+     21.76,
+     40.92,
+     64.51,
+     67.02,
+     85.76,
+     106.75,
+     109.7,
+     133.35
+    ],
+    "dur": 148.9
+   }
+  }
  },
  {
   "id": "robot",
@@ -5721,7 +5857,41 @@
     "Inventing Roboti (Blackbird, Virginia Commonwealth University)",
     "https://blackbird-archive.vcu.edu/v21n2/gallery/capek-brothers/roboti-page.shtml"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     5.36,
+     16.89,
+     19.16,
+     36.92,
+     57.43,
+     60.03,
+     82.7,
+     95.1,
+     97.41,
+     117.92
+    ],
+    "dur": 131.0
+   },
+   "h": {
+    "starts": [
+     0.0,
+     6.03,
+     17.88,
+     20.6,
+     39.91,
+     61.41,
+     64.12,
+     88.71,
+     101.31,
+     103.65,
+     126.18
+    ],
+    "dur": 140.4
+   }
+  }
  },
  {
   "id": "cerveau",
@@ -5831,7 +6001,41 @@
     "Pourquoi notre cerveau est-il devenu aussi énergivore ? (Techno-Science)",
     "https://www.techno-science.net/fr/actualites/pourquoi-notre-cerveau-est-il-devenu-aussi-energivore-24169"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     5.74,
+     15.12,
+     17.95,
+     32.83,
+     47.55,
+     50.22,
+     67.89,
+     80.67,
+     83.44,
+     100.18
+    ],
+    "dur": 114.5
+   },
+   "h": {
+    "starts": [
+     0.0,
+     6.56,
+     17.17,
+     20.68,
+     36.63,
+     52.2,
+     55.31,
+     74.64,
+     87.98,
+     90.62,
+     108.19
+    ],
+    "dur": 124.1
+   }
+  }
  },
  {
   "id": "muraille",
@@ -5941,6 +6145,40 @@
     "La Grande Muraille de Chine est visible depuis l'espace, vrai ou faux ? (Futura)",
     "https://www.futura-sciences.com/sciences/questions-reponses/espace-grande-muraille-chine-divisible-depuis-espace-vrai-faux-21652/"
    ]
-  ]
+  ],
+  "audio": {
+   "f": {
+    "starts": [
+     0.0,
+     5.55,
+     14.57,
+     17.09,
+     33.28,
+     51.64,
+     53.98,
+     77.24,
+     90.95,
+     93.58,
+     117.99
+    ],
+    "dur": 133.0
+   },
+   "h": {
+    "starts": [
+     0.0,
+     5.5,
+     15.65,
+     18.55,
+     35.24,
+     55.49,
+     57.96,
+     83.14,
+     97.75,
+     100.69,
+     125.43
+    ],
+    "dur": 140.7
+   }
+  }
  }
 ]
