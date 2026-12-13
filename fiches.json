@@ -5172,5 +5172,775 @@
     "dur": 147.9
    }
   }
+ },
+ {
+  "id": "amundsen",
+  "date": "2026-12-14",
+  "cat": "Histoire",
+  "img": "amundsen.jpg",
+  "commons": "File:Amundsen Expedition at South Pole.jpg",
+  "cr": "Expédition Amundsen, 1911, domaine public (Wikimedia Commons)",
+  "title": "Le 14 décembre 1911, Roald Amundsen est le premier homme à atteindre le pôle Sud",
+  "lede": "Le Norvégien a gagné la course contre le Britannique Robert Scott avec plus d'un mois d'avance. Son secret : des chiens, des réserves en abondance et une préparation minutieuse.",
+  "cap": "Les membres de l'expédition Amundsen devant leur tente, Polheim, au pôle Sud, en décembre 1911.",
+  "body": [
+   [
+    "h",
+    "Un changement de cap secret"
+   ],
+   [
+    "p",
+    "Roald Amundsen naît en 1872 près d'Oslo. Il rêve d'abord du pôle Nord et emprunte pour cela le Fram, le navire de l'explorateur Fridtjof Nansen. Mais en 1909, deux Américains, Frederick Cook puis Robert Peary, affirment l'un après l'autre avoir atteint le pôle Nord. Amundsen change alors d'objectif sans le crier sur les toits : il mettra le cap au sud."
+   ],
+   [
+    "p",
+    "Un concurrent est déjà sur les rangs : le Britannique Robert Falcon Scott. Le 14 janvier 1911, Amundsen installe son camp de base, Framheim, dans la baie des Baleines, au bord de l'Antarctique. Ce choix lui fait gagner une centaine de kilomètres par rapport au point de départ de Scott."
+   ],
+   [
+    "h",
+    "Des chiens et des réserves"
+   ],
+   [
+    "p",
+    "Après l'hiver austral, Amundsen part en octobre 1911 avec quatre compagnons, quatre traîneaux et 52 chiens du Groenland. Il a installé sur la route des dépôts de nourriture bien plus abondants que ceux de Scott. Les chiens tirent les traîneaux sur la glace et la neige, mais la moitié d'entre eux sont sacrifiés en chemin."
+   ],
+   [
+    "p",
+    "Le 14 décembre 1911, vers 15 heures, les instruments indiquent qu'ils sont arrivés. Les cinq hommes plantent le drapeau norvégien. Ils sont en route depuis 57 jours et restent en bonne santé. Pour fêter l'événement, ils ajoutent un morceau de viande de phoque à leur dîner."
+   ],
+   [
+    "h",
+    "Une lettre pour le perdant"
+   ],
+   [
+    "p",
+    "Avant de repartir, le 18 décembre, Amundsen laisse sur place une petite tente, baptisée Polheim, « la maison du pôle ». À l'intérieur, une lettre pour le roi de Norvège et quelques mots pour Scott, au cas où l'expédition norvégienne ne rentrerait pas. Scott atteint le pôle 35 jours plus tard et découvre la tente. Lui et ses compagnons mourront sur le chemin du retour, tandis qu'Amundsen et les siens rentrent sains et saufs."
+   ]
+  ],
+  "figs": [
+   [
+    "14 déc. 1911",
+    "arrivée au pôle Sud"
+   ],
+   [
+    "52",
+    "chiens au départ"
+   ],
+   [
+    "35 jours",
+    "d'avance sur Scott"
+   ]
+  ],
+  "keep": [
+   "Roald Amundsen a atteint le pôle Sud le 14 décembre 1911.",
+   "Il a battu le Britannique Robert Scott de 35 jours.",
+   "Ses chiens de traîneau et ses réserves abondantes ont fait la différence."
+  ],
+  "quiz": [
+   {
+    "q": "De quel pays venait Roald Amundsen ?",
+    "o": [
+     "De Norvège",
+     "Du Royaume-Uni",
+     "Du Danemark"
+    ],
+    "a": 0,
+    "e": "Amundsen était norvégien et a planté le drapeau de la Norvège au pôle Sud."
+   },
+   {
+    "q": "Qu'a laissé Amundsen au pôle Sud en repartant ?",
+    "o": [
+     "Rien du tout",
+     "Une tente avec une lettre pour le roi de Norvège et un mot pour Scott",
+     "Un de ses traîneaux et tous ses chiens"
+    ],
+    "a": 1,
+    "e": "La tente Polheim contenait une lettre pour le roi et quelques mots pour Scott."
+   },
+   {
+    "q": "Combien de jours après Amundsen Scott a-t-il atteint le pôle ?",
+    "o": [
+     "3 jours",
+     "35 jours",
+     "1 an"
+    ],
+    "a": 1,
+    "e": "Scott y est arrivé 35 jours plus tard, et il est mort sur le chemin du retour."
+   }
+  ],
+  "src": [
+   [
+    "14 décembre 1911 : Amundsen atteint le pôle Sud (Hérodote)",
+    "https://www.herodote.net/14_decembre_1911-evenement-19111214.php"
+   ],
+   [
+    "Amundsen reaches South Pole (History.com)",
+    "https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole"
+   ],
+   [
+    "The race to the South Pole: Scott and Amundsen (Royal Museums Greenwich)",
+    "https://www.rmg.co.uk/stories/topics/race-south-pole-scott-amundsen"
+   ]
+  ]
+ },
+ {
+  "id": "ciel-bleu",
+  "date": "2026-12-15",
+  "cat": "Sciences",
+  "img": "ciel.jpg",
+  "commons": "File:Top of Atmosphere.jpg",
+  "cr": "NASA Earth Observatory (équipage de l'ISS), domaine public",
+  "title": "Le ciel est bleu parce que l'air disperse le bleu bien plus que le rouge",
+  "lede": "La lumière du Soleil est blanche, mais en traversant l'air, ses couleurs ne suivent pas toutes le même chemin. Le bleu rebondit dans toutes les directions… et colore tout le ciel.",
+  "cap": "Vue depuis la Station spatiale internationale : la fine couche bleue de l'atmosphère, avec la Lune au-dessus.",
+  "body": [
+   [
+    "h",
+    "Une lumière faite de toutes les couleurs"
+   ],
+   [
+    "p",
+    "La lumière du Soleil nous paraît blanche, mais elle contient en réalité toutes les couleurs de l'arc-en-ciel, du violet au rouge. Chaque couleur correspond à une longueur d'onde : courte pour le violet et le bleu, longue pour l'orange et le rouge."
+   ],
+   [
+    "p",
+    "Quand cette lumière traverse l'atmosphère, elle rencontre d'innombrables molécules d'air, surtout de l'azote et de l'oxygène. Ces molécules sont bien plus petites que la longueur d'onde de la lumière. Elles renvoient une partie de la lumière dans toutes les directions : c'est la diffusion."
+   ],
+   [
+    "h",
+    "Le bleu, champion de la diffusion"
+   ],
+   [
+    "p",
+    "Toutes les couleurs ne sont pas diffusées de la même façon. Plus la longueur d'onde est courte, plus la lumière est dispersée. Le physicien britannique Lord Rayleigh l'a montré dans les années 1870, d'où le nom de « diffusion Rayleigh ». Le bleu est donc renvoyé partout dans le ciel, et c'est lui que nous voyons en levant les yeux, quelle que soit la direction."
+   ],
+   [
+    "p",
+    "Pourquoi pas violet, alors que le violet est encore plus diffusé ? D'abord parce qu'une grande partie de la lumière violette est absorbée dans la haute atmosphère. Ensuite parce que notre œil est beaucoup moins sensible au violet qu'au bleu."
+   ],
+   [
+    "h",
+    "Rouge au coucher, noir sur la Lune"
+   ],
+   [
+    "p",
+    "Le soir, le Soleil est bas sur l'horizon : sa lumière traverse une couche d'air bien plus épaisse avant de nous atteindre. En chemin, le bleu a été dispersé ailleurs, et il ne reste surtout que l'orange et le rouge. D'où les couchers de soleil flamboyants. Et sur la Lune, sans atmosphère pour diffuser la lumière, le ciel reste noir, même en plein jour."
+   ]
+  ],
+  "figs": [
+   [
+    "années 1870",
+    "Lord Rayleigh explique la diffusion"
+   ],
+   [
+    "azote et oxygène",
+    "les molécules qui diffusent la lumière"
+   ],
+   [
+    "noir",
+    "le ciel de la Lune, sans atmosphère"
+   ]
+  ],
+  "keep": [
+   "Le ciel est bleu car les molécules d'air diffusent beaucoup plus le bleu que le rouge.",
+   "Le violet est peu visible : il est absorbé en haute altitude et notre œil y est peu sensible.",
+   "Au coucher du soleil, la lumière traverse plus d'air et il ne reste que l'orange et le rouge."
+  ],
+  "quiz": [
+   {
+    "q": "Quel phénomène rend le ciel bleu ?",
+    "o": [
+     "Le reflet des océans",
+     "La diffusion de la lumière par les molécules d'air",
+     "La couleur de l'oxygène"
+    ],
+    "a": 1,
+    "e": "C'est la diffusion Rayleigh : les courtes longueurs d'onde, comme le bleu, sont dispersées dans toutes les directions."
+   },
+   {
+    "q": "Pourquoi le ciel n'est-il pas violet ?",
+    "o": [
+     "Le violet n'existe pas dans la lumière du Soleil",
+     "Le violet est en partie absorbé en altitude et notre œil y est moins sensible",
+     "Le violet est trop lourd"
+    ],
+    "a": 1,
+    "e": "Le violet est pourtant encore plus diffusé que le bleu."
+   },
+   {
+    "q": "De quelle couleur est le ciel en plein jour sur la Lune ?",
+    "o": [
+     "Bleu",
+     "Rouge",
+     "Noir"
+    ],
+    "a": 2,
+    "e": "Sans atmosphère, rien ne diffuse la lumière : le ciel lunaire reste noir."
+   }
+  ],
+  "src": [
+   [
+    "Le ciel est bleu, car le Soleil couchant est orange (ou l'inverse ?) (Techno-Science)",
+    "https://www.techno-science.net/fr/actualites/le-ciel-est-bleu-car-le-soleil-couchant-est-orange-ou-l-inverse-24985"
+   ],
+   [
+    "Les couleurs du ciel (Fondation La main à la pâte)",
+    "https://fondation-lamap.org/sites/default/files/pdf/les-couleurs-du-ciel.pdf"
+   ],
+   [
+    "Bleu, blanc, rouge : pourquoi le ciel change-t-il de couleur ? (Futura)",
+    "https://www.futura-sciences.com/planete/actualites/climatologie-bleu-blanc-rouge-ciel-change-t-il-couleur-23569/"
+   ]
+  ]
+ },
+ {
+  "id": "manchot",
+  "date": "2026-12-16",
+  "cat": "Animaux",
+  "img": "manchot.jpg",
+  "commons": "File:Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg",
+  "cr": "Ian Duffy, CC BY 2.0",
+  "title": "Le manchot empereur couve son œuf sur ses pattes, à -40 °C, sans manger pendant quatre mois",
+  "lede": "C'est le seul animal qui se reproduit en plein hiver antarctique. Pendant que la femelle part en mer, le père garde l'œuf au chaud sur ses pieds, serré contre des milliers d'autres mâles.",
+  "cap": "Deux manchots empereurs adultes et un jeune sur l'île Snow Hill, en Antarctique.",
+  "body": [
+   [
+    "h",
+    "Le plus grand des manchots"
+   ],
+   [
+    "p",
+    "Le manchot empereur vit uniquement autour de l'Antarctique. C'est le plus grand et le plus lourd de tous les manchots : il peut mesurer plus d'un mètre et peser entre 20 et 40 kilos. Il est aussi le seul animal à se reproduire pendant l'hiver antarctique, quand la température de l'air peut descendre à -40 °C et que le vent souffle jusqu'à 144 km/h."
+   ],
+   [
+    "h",
+    "Un père couveur"
+   ],
+   [
+    "p",
+    "Vers avril ou mai, la femelle pond un œuf unique d'environ 450 grammes. Elle le fait aussitôt passer sur les pattes du mâle, sans le laisser toucher la glace. Puis elle repart vers l'océan pour reconstituer ses forces en se nourrissant."
+   ],
+   [
+    "p",
+    "Le mâle reste seul avec l'œuf posé sur ses pieds, recouvert par un repli de peau du ventre qui le garde au chaud. Il le couve un peu plus de deux mois, dans la nuit polaire et le blizzard. Il ne peut pas aller pêcher : depuis son arrivée sur la glace, il jeûne environ quatre mois. À la fin, il a perdu à peu près la moitié de son poids."
+   ],
+   [
+    "h",
+    "La « tortue » pour survivre"
+   ],
+   [
+    "p",
+    "Pour tenir, les mâles se serrent les uns contre les autres par milliers, en formant ce que les scientifiques appellent une « tortue ». Au centre du groupe, la température peut atteindre 37,5 °C. Le groupe bouge sans cesse par petits pas, si bien que ceux qui grelottent sur les bords finissent par passer à l'intérieur."
+   ],
+   [
+    "p",
+    "Quand le poussin éclôt, la femelle revient enfin de la mer. Les parents se relaient alors pour nourrir le petit, et le père peut à son tour partir en mer pour manger."
+   ]
+  ],
+  "figs": [
+   [
+    "-40 °C",
+    "la température de l'air en hiver"
+   ],
+   [
+    "≈ 4 mois",
+    "de jeûne pour le mâle"
+   ],
+   [
+    "37,5 °C",
+    "au cœur de la « tortue »"
+   ]
+  ],
+  "keep": [
+   "Le manchot empereur est le seul animal à se reproduire pendant l'hiver antarctique.",
+   "Le mâle couve l'œuf sur ses pattes pendant plus de deux mois, sans manger.",
+   "Les mâles se serrent en « tortue » pour résister au froid."
+  ],
+  "quiz": [
+   {
+    "q": "Qui couve l'œuf chez le manchot empereur ?",
+    "o": [
+     "La femelle",
+     "Le mâle",
+     "Les deux à tour de rôle chaque jour"
+    ],
+    "a": 1,
+    "e": "La femelle repart en mer, et le mâle garde l'œuf sur ses pattes pendant plus de deux mois."
+   },
+   {
+    "q": "Pendant combien de temps le mâle jeûne-t-il ?",
+    "o": [
+     "Environ une semaine",
+     "Environ quatre mois",
+     "Environ un an"
+    ],
+    "a": 1,
+    "e": "Il ne mange rien depuis son arrivée sur la glace jusqu'au retour de la femelle, et perd la moitié de son poids."
+   },
+   {
+    "q": "Comment les mâles résistent-ils au froid ?",
+    "o": [
+     "Ils creusent des terriers",
+     "Ils se serrent en groupe, en formant une « tortue »",
+     "Ils hibernent"
+    ],
+    "a": 1,
+    "e": "Au centre du groupe, la température peut atteindre 37,5 °C."
+   }
+  ],
+  "src": [
+   [
+    "Manchot empereur : qu'est-ce que c'est ? (Futura)",
+    "https://www.futura-sciences.com/planete/definitions/zoologie-manchot-empereur-9866/"
+   ],
+   [
+    "Manchot (Larousse, encyclopédie Vie sauvage)",
+    "https://www.larousse.fr/encyclopedie/vie-sauvage/manchot/178190"
+   ],
+   [
+    "Le manchot empereur est égoïste… ce qui réchauffe la communauté (Futura)",
+    "https://www.futura-sciences.com/planete/actualites/zoologie-manchot-empereur-egoiste-ce-rechauffe-communaute-42782/"
+   ]
+  ]
+ },
+ {
+  "id": "wright",
+  "date": "2026-12-17",
+  "cat": "Inventions",
+  "img": "wright.jpg",
+  "commons": "File:First flight2.jpg",
+  "cr": "John T. Daniels, 1903, Bibliothèque du Congrès, domaine public",
+  "title": "Le 17 décembre 1903, le premier vol en avion a duré 12 secondes",
+  "lede": "Ce jour-là, sur une plage venteuse de Caroline du Nord, Orville Wright parcourt 36 mètres dans les airs. C'est moins que la longueur d'un avion de ligne actuel, mais c'est le début de l'aviation.",
+  "cap": "Le premier vol du Wright Flyer, le 17 décembre 1903 : Orville est aux commandes, Wilbur court à côté.",
+  "body": [
+   [
+    "h",
+    "Deux réparateurs de vélos"
+   ],
+   [
+    "p",
+    "Wilbur et Orville Wright sont deux frères américains qui fabriquent et réparent des bicyclettes à Dayton, dans l'Ohio. Passionnés de mécanique, ils se lancent en 1899 dans un projet fou : construire une machine plus lourde que l'air capable de voler par ses propres moyens et d'être dirigée par un pilote."
+   ],
+   [
+    "p",
+    "Pendant plusieurs années, ils testent des planeurs sur les dunes de Kitty Hawk, en Caroline du Nord, où le vent est fort et régulier. Puis ils construisent le Wright Flyer : un biplan de 274 kilos, aux ailes de 12 mètres d'envergure, avec un moteur à essence mis au point avec leur mécanicien Charles Taylor. Le moteur entraîne deux hélices en bois grâce à des chaînes de vélo."
+   ],
+   [
+    "h",
+    "Douze secondes historiques"
+   ],
+   [
+    "p",
+    "Le 14 décembre 1903, les frères tirent à pile ou face pour savoir qui pilotera. Wilbur gagne, mais son essai échoue et l'appareil doit être réparé. Le 17 décembre, c'est au tour d'Orville. Il fait très froid et le vent souffle fort, jusqu'à 43 km/h."
+   ],
+   [
+    "p",
+    "À 10 h 35, le Flyer décolle. Orville, allongé sur l'aile, reste en l'air 12 secondes et se pose 36 mètres plus loin, après avoir volé à environ 3 mètres du sol. Un témoin, John T. Daniels, déclenche l'appareil photo des frères et prend l'une des images les plus célèbres de l'histoire."
+   ],
+   [
+    "h",
+    "Quatre vols dans la journée"
+   ],
+   [
+    "p",
+    "Les frères volent à tour de rôle quatre fois ce jour-là, devant cinq témoins. Le dernier vol, piloté par Wilbur, parcourt environ 260 mètres en 59 secondes. Peu de journaux en parlent le lendemain. Mais l'âge de l'avion a commencé. Le Flyer original est aujourd'hui exposé au musée national de l'Air et de l'Espace, à Washington."
+   ]
+  ],
+  "figs": [
+   [
+    "12 s",
+    "la durée du premier vol"
+   ],
+   [
+    "36 m",
+    "la distance parcourue"
+   ],
+   [
+    "260 m",
+    "le plus long vol de la journée, en 59 s"
+   ]
+  ],
+  "keep": [
+   "Le premier vol motorisé et piloté a eu lieu le 17 décembre 1903 à Kitty Hawk.",
+   "Orville Wright a volé 12 secondes sur 36 mètres.",
+   "Les frères Wright réparaient des vélos à Dayton, dans l'Ohio."
+  ],
+  "quiz": [
+   {
+    "q": "Quel était le métier des frères Wright ?",
+    "o": [
+     "Pilotes militaires",
+     "Fabricants et réparateurs de bicyclettes",
+     "Ingénieurs automobiles"
+    ],
+    "a": 1,
+    "e": "Ils tenaient un atelier de cycles à Dayton, dans l'Ohio."
+   },
+   {
+    "q": "Combien de temps a duré le tout premier vol ?",
+    "o": [
+     "12 secondes",
+     "12 minutes",
+     "2 heures"
+    ],
+    "a": 0,
+    "e": "Orville est resté en l'air 12 secondes et a parcouru 36 mètres."
+   },
+   {
+    "q": "Comment les frères ont-ils choisi qui piloterait le premier essai ?",
+    "o": [
+     "Le plus âgé a été choisi",
+     "À pile ou face",
+     "Par un vote des témoins"
+    ],
+    "a": 1,
+    "e": "Wilbur a gagné le tirage, mais son essai du 14 décembre a échoué."
+   }
+  ],
+  "src": [
+   [
+    "1903 Wright Flyer (Smithsonian, National Air and Space Museum)",
+    "https://airandspace.si.edu/collection-objects/x/nasm_A20050452000"
+   ],
+   [
+    "17 décembre 1903 : premiers vols des frères Wright (Hérodote)",
+    "https://www.herodote.net/17_decembre_1903-evenement-19031217.php"
+   ],
+   [
+    "Vols historiques des frères Wright (Encyclopædia Universalis)",
+    "https://www.universalis.fr/encyclopedie/vols-historiques-des-freres-wright/"
+   ]
+  ]
+ },
+ {
+  "id": "robot",
+  "date": "2026-12-18",
+  "cat": "Langue",
+  "img": null,
+  "commons": null,
+  "cr": null,
+  "cap": null,
+  "title": "Le mot « robot » a été inventé en 1920 pour une pièce de théâtre tchèque",
+  "lede": "Avant de désigner des machines, il désignait des ouvriers artificiels de chair et de sang. Et l'idée du mot vient d'un peintre, qui l'a soufflée à son frère écrivain, le pinceau à la bouche.",
+  "body": [
+   [
+    "h",
+    "Une pièce de science-fiction"
+   ],
+   [
+    "p",
+    "En 1920, l'écrivain tchèque Karel Čapek publie une pièce de théâtre intitulée R.U.R., pour « Rossumovi Univerzální Roboti », c'est-à-dire « Les Robots universels de Rossum ». Elle se déroule dans une usine qui fabrique des ouvriers artificiels, vendus partout dans le monde pour remplacer les humains dans le travail."
+   ],
+   [
+    "p",
+    "Ces premiers robots ne sont ni en métal ni mécaniques. Ils sont fabriqués à partir d'une matière organique artificielle, par des procédés chimiques et biologiques. Ils ressemblent donc davantage à ce que l'on appellerait aujourd'hui des androïdes. Dans la pièce, un robot nommé Radius finit par mener une révolte qui renverse les humains."
+   ],
+   [
+    "h",
+    "Un mot soufflé par un frère"
+   ],
+   [
+    "p",
+    "Karel Čapek ne savait pas comment nommer ses créatures. Il pensait à « laboři », tiré du latin labor, le travail, mais il trouvait ce mot trop savant. Selon un récit publié en 1933 dans le journal tchèque Lidové noviny, il alla voir son frère Josef, un peintre, qui travaillait devant son chevalet. Le pinceau entre les dents, Josef lui répondit simplement : « Alors appelle-les roboti. »"
+   ],
+   [
+    "p",
+    "Le mot vient du tchèque « robota », qui désignait le travail forcé : les corvées que les paysans serfs devaient accomplir gratuitement pour leur seigneur. Un robot, c'est donc à l'origine un travailleur forcé."
+   ],
+   [
+    "h",
+    "Un succès mondial"
+   ],
+   [
+    "p",
+    "La pièce est jouée pour la première fois en janvier 1921 et connaît un succès immense : elle est traduite dans plus de trente langues peu après sa publication. Le mot « robot » se répand avec elle dans le monde entier. Karel Čapek voyait dans sa pièce une mise en garde : selon lui, ce que le cerveau humain produit peut échapper au contrôle des mains humaines."
+   ]
+  ],
+  "figs": [
+   [
+    "1920",
+    "publication de la pièce R.U.R."
+   ],
+   [
+    "« robota »",
+    "le travail forcé, en tchèque"
+   ],
+   [
+    "30+",
+    "langues de traduction"
+   ]
+  ],
+  "keep": [
+   "Le mot « robot » apparaît en 1920 dans la pièce R.U.R. de Karel Čapek.",
+   "C'est son frère Josef, peintre, qui lui a suggéré ce mot.",
+   "Il vient du tchèque « robota », le travail forcé."
+  ],
+  "quiz": [
+   {
+    "q": "D'où vient le mot « robot » ?",
+    "o": [
+     "Du tchèque « robota », le travail forcé",
+     "De l'anglais « rob », voler",
+     "Du nom d'un ingénieur japonais"
+    ],
+    "a": 0,
+    "e": "La « robota » désignait les corvées imposées aux paysans serfs."
+   },
+   {
+    "q": "Qui a suggéré le mot « robot » à Karel Čapek ?",
+    "o": [
+     "Son éditeur",
+     "Son frère Josef, peintre",
+     "Un spectateur de la pièce"
+    ],
+    "a": 1,
+    "e": "Selon un récit de 1933, Josef lui a soufflé le mot sans quitter son chevalet."
+   },
+   {
+    "q": "De quoi étaient faits les robots de la pièce R.U.R. ?",
+    "o": [
+     "De métal et de fils électriques",
+     "D'une matière organique artificielle",
+     "De bois"
+    ],
+    "a": 1,
+    "e": "Les robots de Čapek étaient fabriqués par des procédés chimiques et biologiques, pas mécaniques."
+   }
+  ],
+  "src": [
+   [
+    "The Czech Play That Gave Us the Word 'Robot' (The MIT Press Reader)",
+    "https://thereader.mitpress.mit.edu/origin-word-robot-rur"
+   ],
+   [
+    "The Origin Of The Word 'Robot' (Science Friday)",
+    "https://www.sciencefriday.com/segments/the-origin-of-the-word-robot/"
+   ],
+   [
+    "Inventing Roboti (Blackbird, Virginia Commonwealth University)",
+    "https://blackbird-archive.vcu.edu/v21n2/gallery/capek-brothers/roboti-page.shtml"
+   ]
+  ]
+ },
+ {
+  "id": "cerveau",
+  "date": "2026-12-19",
+  "cat": "Corps humain",
+  "img": "cerveau.jpg",
+  "commons": "File:Skull and brain normal human.svg",
+  "cr": "Patrick J. Lynch, CC BY 2.5",
+  "title": "Le cerveau ne pèse que 2 % de notre corps mais consomme 20 % de notre énergie",
+  "lede": "Avec 1,3 à 1,5 kilo, c'est un organe léger. Mais il fonctionne jour et nuit, et il est l'un des plus gourmands de tout l'organisme.",
+  "cap": "Schéma du cerveau humain dans le crâne, vu de profil.",
+  "body": [
+   [
+    "h",
+    "Un petit organe très gourmand"
+   ],
+   [
+    "p",
+    "Le cerveau humain pèse en moyenne environ 1,5 kilo chez l'homme et 1,3 kilo chez la femme, soit à peu près 2 % du poids du corps. Pourtant, il utilise à lui seul environ 20 % de toute l'énergie que consomme notre organisme."
+   ],
+   [
+    "p",
+    "Pour fonctionner, il a besoin d'un apport constant de sang. Il mobilise environ 20 % du sang et de l'oxygène du corps, et c'est l'un des organes les plus irrigués. Son carburant principal est le glucose, un sucre apporté par le sang."
+   ],
+   [
+    "h",
+    "86 milliards de neurones"
+   ],
+   [
+    "p",
+    "Pourquoi une telle consommation ? Le cerveau contient environ 86 milliards de neurones, reliés entre eux par un nombre gigantesque de connexions, les synapses. Les neurones communiquent sans arrêt par de petits signaux électriques et chimiques. Produire ces signaux en permanence demande beaucoup d'énergie."
+   ],
+   [
+    "p",
+    "Cela permet aussi de tordre le cou à une idée reçue : nous n'utilisons pas seulement 10 % de notre cerveau. Un organe aussi coûteux en énergie, presque entièrement inutile, n'aurait guère de sens."
+   ],
+   [
+    "h",
+    "Toutes les régions ne se valent pas"
+   ],
+   [
+    "p",
+    "Une étude publiée en 2023, menée sur 30 personnes, a mesuré la consommation d'énergie des différentes régions du cerveau. Les zones les plus récentes dans l'évolution humaine, liées à la réflexion, à la résolution de problèmes et à la prise de décision, sont les plus gourmandes."
+   ]
+  ],
+  "figs": [
+   [
+    "2 %",
+    "du poids du corps"
+   ],
+   [
+    "20 %",
+    "de l'énergie consommée"
+   ],
+   [
+    "86 milliards",
+    "de neurones"
+   ]
+  ],
+  "keep": [
+   "Le cerveau représente environ 2 % du poids du corps mais consomme environ 20 % de son énergie.",
+   "Son carburant principal est le glucose.",
+   "Il contient environ 86 milliards de neurones."
+  ],
+  "quiz": [
+   {
+    "q": "Quelle part de l'énergie du corps le cerveau consomme-t-il ?",
+    "o": [
+     "Environ 2 %",
+     "Environ 20 %",
+     "Environ 80 %"
+    ],
+    "a": 1,
+    "e": "Il consomme environ 20 % de l'énergie, pour seulement 2 % du poids du corps."
+   },
+   {
+    "q": "Quel est le carburant principal du cerveau ?",
+    "o": [
+     "Le glucose",
+     "Les protéines",
+     "Le calcium"
+    ],
+    "a": 0,
+    "e": "Le glucose, un sucre, lui est apporté en permanence par le sang."
+   },
+   {
+    "q": "Combien de neurones contient environ le cerveau humain ?",
+    "o": [
+     "86 millions",
+     "86 milliards",
+     "86 000"
+    ],
+    "a": 1,
+    "e": "Environ 86 milliards, selon les estimations actuelles."
+   }
+  ],
+  "src": [
+   [
+    "Le cerveau en bref (Fondation La main à la pâte)",
+    "https://fondation-lamap.org/sites/default/files/pdf/Le%20cerveau%20en%20bref.pdf"
+   ],
+   [
+    "Votre cerveau en 15 chiffres clés (Futura)",
+    "https://www.futura-sciences.com/sante/actualites/biologie-votre-cerveau-15-chiffres-cles-51904/"
+   ],
+   [
+    "Pourquoi notre cerveau est-il devenu aussi énergivore ? (Techno-Science)",
+    "https://www.techno-science.net/fr/actualites/pourquoi-notre-cerveau-est-il-devenu-aussi-energivore-24169"
+   ]
+  ]
+ },
+ {
+  "id": "muraille",
+  "date": "2026-12-20",
+  "cat": "Architecture",
+  "img": "muraille.jpg",
+  "commons": "File:20090529 Great Wall 8185.jpg",
+  "cr": "Jakub Hałun, CC BY-SA 3.0",
+  "title": "Non, la Grande Muraille de Chine n'est pas visible à l'œil nu depuis l'espace",
+  "lede": "C'est l'une des idées reçues les plus répandues. Elle est née bien avant le premier voyage spatial, et c'est un astronaute chinois qui l'a démentie le plus clairement.",
+  "cap": "La Grande Muraille de Chine près de Jinshanling, au nord-est de Pékin.",
+  "body": [
+   [
+    "h",
+    "Un mythe plus vieux que les fusées"
+   ],
+   [
+    "p",
+    "La Grande Muraille est un immense ensemble de fortifications construit au fil des siècles dans le nord de la Chine. Sa partie principale s'étend sur environ 7 200 kilomètres. Elle est inscrite au patrimoine mondial de l'Unesco depuis 1987."
+   ],
+   [
+    "p",
+    "L'idée qu'on pourrait la voir depuis l'espace est apparue bien avant les voyages spatiaux. En 1932, une célèbre rubrique de curiosités américaine, Ripley's Believe It or Not!, affirmait même qu'elle serait la seule construction humaine visible depuis la Lune. Personne ne pouvait alors le vérifier."
+   ],
+   [
+    "h",
+    "Ce qu'ont vu les astronautes"
+   ],
+   [
+    "p",
+    "Depuis la Lune, Neil Armstrong a vu des continents, des lacs et des taches blanches, mais aucune construction humaine. Et même en orbite autour de la Terre, bien plus près, la Muraille reste introuvable à l'œil nu. En octobre 2003, Yang Liwei, premier astronaute chinois, a fait 14 fois le tour de la Terre. À son retour, il a reconnu qu'il ne l'avait pas vue."
+   ],
+   [
+    "p",
+    "La raison est simple. La Muraille est très longue, mais elle ne fait que quelques mètres de large. Surtout, sa couleur est très proche de celle du sol qui l'entoure. Or notre œil repère surtout les contrastes."
+   ],
+   [
+    "h",
+    "Des routes plus visibles qu'elle"
+   ],
+   [
+    "p",
+    "Les astronautes repèrent plus facilement des routes dans le désert, des pistes d'aéroport ou des canaux d'irrigation, qui tranchent sur le paysage. En 2004, l'astronaute Leroy Chiao a photographié depuis la Station spatiale internationale une région au nord de Pékin. Des experts de la NASA ont estimé que l'image montrait sans doute un tronçon de la Muraille, mais Chiao lui-même n'était pas sûr de ce qu'il voyait."
+   ]
+  ],
+  "figs": [
+   [
+    "≈ 7 200 km",
+    "la longueur de la partie principale"
+   ],
+   [
+    "1932",
+    "le mythe apparaît dans Ripley's"
+   ],
+   [
+    "2003",
+    "Yang Liwei ne la voit pas depuis l'orbite"
+   ]
+  ],
+  "keep": [
+   "La Grande Muraille n'est pas visible à l'œil nu depuis l'espace.",
+   "Elle est étroite et de la même couleur que le sol, donc sans contraste.",
+   "L'astronaute chinois Yang Liwei a confirmé ne pas l'avoir vue en 2003."
+  ],
+  "quiz": [
+   {
+    "q": "Pourquoi la Grande Muraille est-elle si difficile à voir depuis l'orbite ?",
+    "o": [
+     "Elle est trop courte",
+     "Elle est étroite et de la même couleur que le sol",
+     "Elle est toujours cachée par les nuages"
+    ],
+    "a": 1,
+    "e": "Notre œil repère les contrastes, et la Muraille se confond avec le paysage."
+   },
+   {
+    "q": "Qui a déclaré en 2003 ne pas avoir vu la Muraille depuis l'espace ?",
+    "o": [
+     "Neil Armstrong",
+     "Yang Liwei, premier astronaute chinois",
+     "Thomas Pesquet"
+    ],
+    "a": 1,
+    "e": "Après 14 tours de la Terre, il a reconnu ne pas l'avoir vue."
+   },
+   {
+    "q": "Qu'est-ce que les astronautes repèrent plus facilement que la Muraille ?",
+    "o": [
+     "Des routes dans le désert et des pistes d'aéroport",
+     "Des maisons isolées",
+     "Des voitures"
+    ],
+    "a": 0,
+    "e": "Ces constructions contrastent davantage avec le paysage."
+   }
+  ],
+  "src": [
+   [
+    "Is China's Great Wall Visible from Space? (Scientific American)",
+    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/"
+   ],
+   [
+    "Is the Great Wall of China Really Visible from Space? (Live Science)",
+    "https://www.livescience.com/34212-great-wall-of-china-only-manmade-object-visible-from-space.html"
+   ],
+   [
+    "La Grande Muraille de Chine est visible depuis l'espace, vrai ou faux ? (Futura)",
+    "https://www.futura-sciences.com/sciences/questions-reponses/espace-grande-muraille-chine-divisible-depuis-espace-vrai-faux-21652/"
+   ]
+  ]
  }
 ]
